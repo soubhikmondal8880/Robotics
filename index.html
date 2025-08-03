@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Fav-icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./fav-icon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./fav-icon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./fav-icon/favicon-16x16.png">
+    <link rel="manifest" href="./fav-icon/site.webmanifest">
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/brands.min.css"
+        integrity="sha512-mXqwRsOznG7CS37KA7CLR1Fc72gfOgp7r8xaVdBKoBKhitcKI/mK+IamtZUf+FAkufXOvVTESu9lPsoQc+kFxg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/fontawesome.min.css"
+        integrity="sha512-J2Gce+WmOttffHOrVKLTlzxIalPXUMDbSfn5ADqp8Vj9EngnjNHr+jjiL3ZB8muEzo+K51gU10X+0eGqGNL7QA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/regular.min.css"
+        integrity="sha512-wwQ/gaGbUFM5xDtqajxQCwISzM1GWLK1T3Ml4ZIIrQ3AciO7bDi9eRynkzdpXwiwGBmdpCgZqfVYeZu5UjVeCw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/solid.min.css"
+        integrity="sha512-SRwBRtvmT+LZLST1GBrRec8GROqtjKU1NK23RKSpdL6IRzn2xPeOfBYSeIlc/9iXYagKB5IX6MyKZF1nq4a1fw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+    <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+
+<body>
+    <header>
+        <!-- ------------Navbar-------------------- -->
+        <div class="navbar_styling_custom ">
+            <nav class="navbar navbar-expand-lg ">
+                <div class="container">
+                    <a class="navbar-brand d-flex align-items-center text-light" href="#"><img src="./images/logo.png"
+                            alt="">
+                        <h1 class="navlogo-text">code.io</h1>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav nav_list navbar_flex_position d-flex justify-content-center ">
+                            <li class="nav-item">
+                                <a class="nav-link active text-light" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active text-light" aria-current="page" href="#">About us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-light" href="#">Services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active text-light" aria-current="page" href="#">Blog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active text-light" aria-current="page" href="#">Contact</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active text-light" aria-current="page" href="#">Pages</a>
+                            </li>
+                        </ul>
+                        <div class="form_side">
+                            <div class="search"><i class="fa-solid fa-magnifying-glass text-light"></i></div>
+                            <!-- <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" /> -->
+                            <div class="language d-flex align-items-center"><i class="fa-solid fa-globe text-light"></i><span
+                                    class="text-light">EN</span></div>
+                            <button class="btn btn-outline-success text-light" type="submit">Login</button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="banner">
+            <div class="container">
+                <div class="banner_content">
+                    <span class="banner_text fw-semibold">AI & Robotics</span>
+                    <h1 class="banner_heading fw-bold">Next Level
+                        Machine
+                        Intelligence</h1>
+                    <div class="banner_lower d-flex align-items-center justify-content-between">
+                        <button class="btn btn-light m-0">Get Started</button>
+                        <div class="education_simulation">
+                            <span>Enhanced Education</span>
+                            <span>Training and Simulation</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section class="ai_dev_tools section_padding">
+            <div class="text-center">
+                <div class="ai_dev_tools_text">
+                    <p class="section_tag d-flex align-items-center justify-content-center m-0"><img
+                            src="./images/Frame (1).png" class="me-2" alt="">WHAT WE DO</p>
+                    <h2 class="section_heading">AI Development Tools Crafted with Brilliance, Style, Quality and
+                        Creativity</h2>
+                </div>
+                <div class="container">
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide"><img src="./images/image (1).png" alt=""></div>
+                            <div class="swiper-slide"><img src="./images/image (2).png" alt=""></div>
+                            <div class="swiper-slide"><img src="./images/image (3).png" alt=""></div>
+                            <div class="swiper-slide"><img src="./images/image (4).png" alt=""></div>
+                            <div class="swiper-slide"><img src="./images/image (5).png" alt=""></div>
+                            <div class="swiper-slide"><img src="./images/image (4).png" alt=""></div>
+                        </div>
+                        <div class="swiper-pagination pagination_custom"></div>
+                    </div>
+                </div>
+        </section>
+        <section class="about_us">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <p class="section_tag d-flex align-items-center m-0"><img src="./images/Frame (1).png"
+                                class="me-2" alt="">ABOUT US</p>
+                        <h2 class="section_heading m-0 p-0">Insight About
+                            Our Company</h2>
+                        <p class="about_us_text text-light">Let our experts prepare a free home analysis for you! Just
+                            fill out our
+                            form.
+                            Surround yourself with the luxury and quality of one of the Saskatoon’s premier
+                            home builder. At properties we take pride in building you everything you
+                            need to call the home.
+                        </p>
+                        <p class="about_us_text text-light">Let our experts prepare a free home analysis for you! Just
+                            fill out our
+                            form.
+                            Surround yourself with the luxury and quality of one of the Saskatoon’s premier
+                            home builder.
+                        </p>
+                        <p class="section_tag d-flex align-items-center m-0 about_us_tag mb-3">Learn more<img
+                                src="./images/Frame (1).png" class="me-2" alt=""></p>
+                        <div class="counting d-flex justify-content-between text-light">
+                            <div class="count_content ">
+                                <p class="tag">Projects</p>
+                                <span class="count">27</span>
+                            </div>
+                            <div class="count_content">
+                                <p class="tag">Campaigns</p>
+                                <span class="count">18</span>
+                            </div>
+                            <div class="count_content">
+                                <p class="tag">Events</p>
+                                <span class="count">56</span>
+                            </div>
+                            <div class="count_content">
+                                <p class="tag">Excellency</p>
+                                <span class="count">13</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 about_us_image">
+                        <figure><img src="./images/about_img.png" alt=""></figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="services section_padding">
+            <div class="container text-center">
+                <div class="">
+                    <p class="section_tag d-flex align-items-center justify-content-center m-0"><img
+                            src="./images/Frame (1).png" class="me-2" alt="">OUR SERVICES</p>
+                    <h2 class="section_heading">Solutions for Accelerated Business Growth</h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 mb-5 d-flex justify-content-center">
+                        <div class="card card_style" style="width: 18rem; border: none;">
+                            <img src="./images/cards1.png" class="card-img-top" alt="...">
+                            <img src="./images/card1.png" class="sub_images" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">AI Code Generation Tools</h5>
+                                <p class="card-text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry.</p>
+                                <p class="section_tag d-flex align-items-center justify-content-center m-0">Lean
+                                    More<img src="./images/Frame (1).png" class="me-2" alt=""></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-5 d-flex justify-content-center">
+                        <div class="card card_style" style="width: 18rem; border: none;">
+                            <img src="./images/cards2.png" class="card-img-top" alt="...">
+                            <img src="./images/card2.png" class="sub_images" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Custom Software Solutions</h5>
+                                <p class="card-text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry.</p>
+                                <p class="section_tag d-flex align-items-center justify-content-center m-0">Lean
+                                    More<img src="./images/Frame (1).png" class="me-2" alt=""></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-5 d-flex justify-content-center">
+                        <div class="card card_style" style="width: 18rem; border: none;">
+                            <img src="./images/cards3.png" class="card-img-top" alt="...">
+                            <img src="./images/card3.png" class="sub_images" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">SaaS Development With AI</h5>
+                                <p class="card-text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry.</p>
+                                <p class="section_tag d-flex align-items-center justify-content-center m-0">Lean
+                                    More<img src="./images/Frame (1).png" class="me-2" alt=""></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-5 d-flex justify-content-center">
+                        <div class="card card_style" style="width: 18rem; border: none;">
+                            <img src="./images/cards3.png" class="card-img-top" alt="...">
+                            <img src="./images/card4.png" class="sub_images" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Blockchain Development</h5>
+                                <p class="card-text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry.</p>
+                                <p class="section_tag d-flex align-items-center justify-content-center m-0">Lean
+                                    More<img src="./images/Frame (1).png" class="me-2" alt=""></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-5 d-flex justify-content-center">
+                        <div class="card card_style" style="width: 18rem; border: none;">
+                            <img src="./images/cards4.png" class="card-img-top" alt="...">
+                            <img src="./images/card5.png" class="sub_images" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Fintech Applications</h5>
+                                <p class="card-text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry.</p>
+                                <p class="section_tag d-flex align-items-center justify-content-center m-0">Lean
+                                    More<img src="./images/Frame (1).png" class="me-2" alt=""></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-5 d-flex justify-content-center">
+                        <div class="card card_style" style="width: 18rem; border: none;">
+                            <img src="./images/cards5.png" class="card-img-top" alt="...">
+                            <img src="./images/card6.png" class="sub_images" alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Coding As A Service (CaaS)</h5>
+                                <p class="card-text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                    industry.</p>
+                                <p class="section_tag d-flex align-items-center justify-content-center m-0">Lean
+                                    More<img src="./images/Frame (1).png" class="me-2" alt=""></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="pricing section_padding">
+            <div class="container text-center">
+                <div class="">
+                    <p class="section_tag d-flex align-items-center justify-content-center m-0"><img
+                            src="./images/Frame (1).png" class="me-2" alt="">Pricing</p>
+                    <h2 class="section_heading">The Best Pricing Plan</h2>
+                </div>
+                <div class="row row-cols-1 row-cols-md-3 g-4 align-items-center">
+                    <div class="col-lg-4">
+                        <div class="card card_padding">
+                            <div class="card-body p-0 text-start">
+                                <h5 class="card-title">Basic</h5>
+                                <p class="card-text">Most Popular</p>
+                            </div>
+                            <p class="price small_card_price"><span>$</span>2.46<span>/mo</span></p>
+                            <p class="price_tag text-black">Yearly<span class="text-black">15% Off</span> </p>
+                            <div class="pricing_list small_card_margin">
+                                <ul>
+                                    <li>Unlimited Products</li>
+                                    <li>Custom Permissions</li>
+                                    <li>Custom Infrastructure</li>
+                                    <li>Unlimited Updates</li>
+                                </ul>
+                            </div>
+                            <div class="card_button"><button class="btn btn-dark m-0 button_padding">Get Started</button></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="card card_padding middle_card_body_background">
+                            <div class="card-body p-0 text-start middle_card_body">
+                                <h5 class="card-title">Standard</h5>
+                                <p class="card-text">Recommended</p>
+                            </div>
+                            <p class="price m-0"><span>$</span>2.46<span>/mo</span></p>
+                            <p class="price_tag">Yearly<span>15% Off</span> </p>
+                            <div class="pricing_list  text-start">
+                                <ul>
+                                    <li>Unlimited Products</li>
+                                    <li>Custom Permissions</li>
+                                    <li>Custom Infrastructure</li>
+                                    <li>Unlimited Updates</li>
+                                </ul>
+                            </div>
+                            <div class="card_button"><button class="btn btn-light m-0 button_padding">Get Started</button></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="card card_padding">
+                            <div class="card-body card_body_margin p-0 text-start">
+                                <h5 class="card-title">Premium</h5>
+                                <p class="card-text">Best Value</p>
+                            </div>
+                            <p class="price small_card_price"><span>$</span>2.46<span>/mo</span></p>
+                            <p class="price_tag text-black">Yearly<span class="text-black">15% Off</span> </p>
+                            <div class="pricing_list small_card_margin">
+                                <ul>
+                                    <li>Unlimited Products</li>
+                                    <li>Custom Permissions</li>
+                                    <li>Custom Infrastructure</li>
+                                    <li>Unlimited Updates</li>
+                                </ul>
+                            </div>
+                            <div class="card_button"><button class="btn btn-dark m-0 button_padding">Get Started</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="gallery section_padding">
+            <div class="container text-center">
+                <div class="gallery_text">
+                    <p class="section_tag d-flex align-items-center justify-content-center m-0"><img
+                            src="./images/Frame (1).png" class="me-2" alt="">Gallery</p>
+                    <h2 class="section_heading">AI-Powered Design</h2>
+                </div>
+                
+                <div class="gallery_content row">
+                    <div class="col-lg-4 mb-2">
+                        <div class="first d-flex" >
+                            <img src="./images/ai.png" alt="" style="width: 50%;">
+                            <img src="./images/tree.png" alt="" style="width: 50%;">
+                        </div>
+                        <div class="second d-flex" >
+                            <img src="./images/butterfly.png" alt="" style="width: 50%;">
+                            <img src="./images/tiger.png" alt="" style="width: 50%;">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-2" style="overflow: hidden;">
+                        <img src="./images/peacock.png" alt=""  style="width: 100%; height: 100%;">
+                    </div>
+                    <div class="col-lg-4 mb-2">
+                        <div class="first d-flex">
+                            <img src="./images/robot.png" alt="" style="width: 50%;">
+                            <img src="./images/human_robot.png" alt="" style="width: 50%;">
+                        </div>
+                        <div class="second d-flex">
+                            <img src="./images/robot_side.png" alt="" style="width: 50%;">
+                            <img src="./images/waterfall.png" alt="" style="width: 50%;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="latest_blog">
+            <div class="container">
+                <div class="row latest_blog_content">
+                    <div class="col-lg-6">
+                        <p class="section_tag d-flex align-items-center m-0"><img src="./images/Frame (1).png"
+                                class="me-2" alt="">Latest Blog</p>
+                        <h2 class="section_heading m-0 p-0">Jane Wilson,
+                            Gaming Creator</h2>
+                        <p class="about_us_text text-light">Lorem Ipsum is simply dummy text of the printing and
+                            typesetting industry .Lorem Ipsum has been the industry's standard dummy text ever since the
+                            1500s.
+                        </p>
+                        <div class=" d-flex justify-content-between text-light">
+                            <div class="count_content ">
+                                <img src="./images/socials.png" alt="">
+                                <span class="count">+258K Views</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 latest_blog_image">
+                        <figure><img src="./images/blog.png" alt=""></figure>
+                    </div>
+                </div>
+                <div class="lower_img d-flex justify-content-end">
+                    <img src="./images/arc.png" alt="">
+                </div>
+            </div>
+        </section>
+        <section class=" section_padding">
+            <div class="container">
+                <div class="faq_content">
+                    <p class="section_tag d-flex align-items-center"><img src="./images/Frame (1).png" class="me-2"
+                            alt="">Questions</p>
+                    <h2 class="section_heading p-0 m-0">Frequently Asked Questions</h2>
+                    <p class="section_text text-light">Lorem Ipsum is simply dummy text of the printing and typesetting
+                        industry.Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+
+                    <div class="accordian_background">
+                        <div class="accordion-item">
+                            <div class="accordion-header">How Soon Will My Order Ship?</div>
+                            <div class="accordion-body">Your order will ship within 3-5 business days.</div>
+                        </div>
+                        <div class="accordion-item">
+                            <div class="accordion-header">Is There Any Warranty Exclusions?</div>
+                            <div class="accordion-body">Some exclusions may apply, check product pages.</div>
+                        </div>
+                        <div class="accordion-item">
+                            <div class="accordion-header">Are There Any Return Exclusions?</div>
+                            <div class="accordion-body">Perishable and customized items are non-returnable.</div>
+                        </div>
+                        <div class="accordion-item">
+                            <div class="accordion-header">Will I Be Charged For A Replacement Item?</div>
+                            <div class="accordion-body">Only if the original return isn't approved.</div>
+                        </div>
+                        <div class="accordion-item">
+                            <div class="accordion-header">How Can I Track My Orders & Payment?</div>
+                            <div class="accordion-body">Use the dashboard or email confirmation link.</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+<footer class="footer bg-black text-light pt-5">
+    <div class="container">
+        <div class="d-flex align-items-center mb-4">
+            <img src="./images/logo.png" alt="Logo" style="height: 30px; margin-right: 10px;">
+            <h4 class="mb-0">code.io</h4>
+        </div>
+
+        <div class="row">
+            <!-- Menu -->
+            <div class="col-md-3 mb-4">
+                <h5 class="fw-bold">Menu</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Catalog</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Features</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Company -->
+            <div class="col-md-3 mb-4">
+                <h5 class="fw-bold">Company</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none">Login</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Sign-up</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Privacy</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Products</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-md-3 mb-4">
+                <h5 class="fw-bold">Contact Us</h5>
+                <p class="mb-1">13/2 Eliz streets, Melbourne<br>VIC 3000, Australia</p>
+                <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+11 23456 78900</p>
+                <p><i class="bi bi-envelope-fill me-2"></i>info@codeio.com</p>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="col-md-3 mb-4">
+                <h5 class="fw-bold">Subscribe Our News Letter</h5>
+                <p>Please provide your email address to subscribe to newsletter.</p>
+                <div class="d-flex gap-3 mt-3">
+                    <a href="#"><i class="bi bi-twitter text-light fs-5"></i></a>
+                    <a href="#"><i class="bi bi-instagram text-light fs-5"></i></a>
+                    <a href="#"><i class="bi bi-facebook text-light fs-5"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="text-light m-0">
+
+    <div class="container text-center py-2">
+        <p class="mb-0">@2025 code.io. ALL RIGHTS RESERVED</p>
+    </div>
+</footer>
+
+
+
+    <!-- ------------popper js------------------ -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"
+        integrity="sha512-2rNj2KJ+D8s1ceNasTIex6z4HWyOnEYLVC3FigGOmyQCZc2eBXKgOxQmo3oKLHyfcj53uz4QMsRCWNbLd32Q1g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-------------------------bootstrap js--------------------->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <!-- ----------------AOS JS--------------------------- -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <!-- -----------------------Swiper JS -------------------->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- -------main js-------------- -->
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
